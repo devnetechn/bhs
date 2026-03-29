@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -v:*)",
+      "Bash(composer --version:*)",
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "Bash(pg_isready:*)",
+      "Bash(psql:*)",
+      "mcp__plugin_context7_context7__query-docs",
+      "Bash(php -m:*)",
+      "Bash(php artisan db:show:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan breeze:install:*)",
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(php artisan migrate:*)",
+      "Bash(npm run build:*)",
+      "Bash(php artisan route:list:*)",
+      "Bash(php artisan migrate:fresh:*)",
+      "Bash(php artisan test:*)",
+      "Bash(PGPASSWORD=123 psql:*)",
+      "Bash(php artisan:*)",
+      "Bash(/c/xampp/php/php.exe artisan test:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
